@@ -1,0 +1,12 @@
+{
+  "name": "Koodi - Pay stores easily",
+  "description": "Koodi helps you find and pay local stores in Rwanda. Fast merchant code directory with instant verification.",
+  "requestFramePermissions": [
+    "geolocation",
+    "camera"
+  ],
+  "permissions": [
+    "RECEIVE_SMS",
+    "READ_SMS"
+  ]
+}
